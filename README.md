@@ -1,1 +1,1 @@
-# android_kernel_infinix_X6531
+# android_kernel_infinix_X6833B
